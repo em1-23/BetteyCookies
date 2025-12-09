@@ -1,0 +1,566 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Badeen+Display&family=Blaka+Ink&family=Cairo+Play:wght@200..1000&family=Changa:wght@200..800&family=Lalezar&family=Lemonada:wght@300..700&family=Libertinus+Keyboard&family=Momo+Signature&family=Noto+Nastaliq+Urdu:wght@400..700&family=Playpen+Sans+Arabic:wght@100..800&family=Playwrite+MX+Guides&family=Qahiri&family=Rakkas&family=Warnes&display=swap');
+
+html{
+    background-color: #131425;
+    color: white;
+}
+
+.price1 ,.pibr ,.theproducts>.h4 ,.pricles{
+    text-decoration: line-through;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+a:hover{
+    color: red;
+}
+
+ul{
+    position: absolute;
+    top: 0%;
+    right: 55%;
+}
+
+li{
+    display: inline;
+    list-style: none;
+}
+
+li>a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-family: 'Cairo Play', sans-serif;
+    margin: 0 1.5rem;
+    transition: all 0.3s ease;
+}
+
+li>a:hover{
+    color: #ff3300;
+    text-decoration: underline;
+}
+
+li>a>h4{
+    display: inline;
+    font-size: 1rem;
+    color: #ff3300;
+    font-family: lemonada, cursive;
+}
+
+.mainli{
+    background-color: #920000;
+    border-radius: 30px;
+}
+ul>li{
+    transition: all 0.3s ease;
+
+}
+ul>li:hover{
+    background-color: #000000;
+    color: white;
+    border-radius: 30px;
+    transform: scale(1.1);
+}
+.mainli >a{
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.logo>h1{
+    font-size: 1.5rem;
+    position: absolute;
+    right: 11%;
+    top: 3px;
+    color: white;
+    display: inline-block;
+}
+
+.logo>h2{
+    display: inline-block;
+    color: transparent;
+    font-size: 1.5rem;
+    position: absolute;
+    right: 5%;
+    top: 1px;
+    background-image: linear-gradient(to right ,rgb(100, 99, 99) 20%,#ff9900 30% 60% ,#4d2900 70% 100%) ;
+    background-clip: text;
+}
+
+.logo>img{
+    width: 75px;
+    height: auto;
+    position: absolute;  
+    right: 5px;
+    top: 5px;
+}
+
+.pestproducts{
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    font-family: lemonada;
+}
+
+.pestproducts h2{
+    color: brown;
+    font-family: lemonada;
+    text-shadow: 0px 10px 6px #000000;
+}
+
+.pestproducts h3{
+    color: #879cca;
+}
+
+.pestproducts img.pos{
+    width: 400px;
+    position: absolute;
+    right: 145%;
+    top: 5%;
+    animation: translateY 10s ease infinite both;
+    height: auto;
+    z-index: 1000;
+}
+
+img.bo{
+    z-index: 99;
+    width: 450px;
+    position: absolute;
+    right: 140%;
+    top: 5%;
+    border-radius: 16px;
+    box-shadow:0px 0px 40px rgba(0, 255, 255, 0.35) ,0px 0px 60px rgba(0, 180, 255, 0.25),0px 0px 80px rgba(0, 120, 255, 0.15) ;
+}
+
+@keyframes translateY {
+    0%{transform: translateY(0);}    
+    10%{transform: translateY(10px);}    
+    30%{transform: translateY(-10px);}    
+    60%{transform: translateY(10px);}    
+    90%{transform: translateY(-10px);}    
+    100%{transform: translateY(0px);}    
+}
+
+.pestproducts a{
+    background-color: #920000;
+    padding: 0 10px;
+    border-radius: 1rem;
+    transition: all 0.5s ease;
+}
+
+.pestproducts a:hover{
+    scale: 1.1;
+    text-decoration: underline;
+    border-radius: 3rem;
+    background-color: white;
+}
+
+.thepriducts{
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    font-family: lemonada;
+}
+
+.mainproduct{
+    position: absolute;
+    top: 0%;
+    right: 700px;
+    width: 550px;
+    height: 425px;
+    border-radius: 16px;
+    box-shadow:0px 0px 40px rgba(0, 255, 255, 0.35) ,0px 0px 60px rgba(0, 180, 255, 0.25),0px 0px 80px rgba(0, 120, 255, 0.15) ;
+    margin: 1rem;
+}
+
+.mainproduct img{
+    width: 300px;
+    height: auto;
+    position: absolute;
+    right: 50%;
+    top: -20%;
+}
+.mainproduct h2{
+    position: absolute;
+    top: 5%;
+    right: 10%;
+    font-size: 1.5rem;
+    color: #6d6d6d;
+}
+.mainproduct h3{
+    position: absolute;
+    top: 18%;
+    right: 10%;
+    font-size: 1.2rem;
+    color: white;
+}
+.mainproduct .price1{
+    position: absolute;
+    top: 40%;
+    right: 15%;
+    font-size: 1.2rem;
+    background-color: #00ff00;
+    font-weight: bold;
+    padding: 0 10px;    
+    color: #131425;
+    border-radius: 10px;
+}
+
+.mainproduct .price2{
+    position: absolute;
+    top: 40%;
+    right: 40%;
+    font-size: 1.2rem;
+    background-color: #131425;
+    font-weight: bold;
+    padding: 0 10px;    
+    color: #00ff00;
+    border-radius: 10px;
+}
+
+.theproducts{
+    position: absolute;
+    top: 15px;
+    right: 285px;
+    background-color: #131425;
+    border-radius: 2rem;
+}
+
+div.theproducts .img{
+    width: 400px;
+    height: 200px;
+    border-radius: 2rem;
+    border-bottom: 2px solid #00ff00;
+}
+
+div.theproducts h2{
+    position: absolute;
+    top: 30%;
+    right: 5%;
+    font-size: 1.2rem;
+    color: #000000;
+    backdrop-filter: blur(10px);
+    padding: 0 15px;
+    border-radius: 1rem;
+}
+
+.theproducts h4{
+    position: absolute;
+    top: 50%;
+    right: 45%;
+    font-size: 1rem;
+    background-color: #879ccab7;
+    backdrop-filter: blur(10px);
+    padding: 0 15px;
+    border-radius: 1rem;
+}
+
+.theproducts .h4{
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    font-size: 1rem;
+    background-color: #ff0000b7;
+    backdrop-filter: blur(10px);
+    padding: 0 15px;
+    border-radius: 1rem;
+}
+
+.theproducts a{
+    position: absolute;
+    top: 0%;
+    left: 1px;
+    background-color: #000000;
+    color: #879cca;
+    padding: 0 10px;
+    border-radius: 50%;
+    border-top-left-radius: 3rem;
+    border-bottom-right-radius: 3rem;
+    transition: all 0.5s ease;
+}
+
+.theproducts a:hover{
+    border-radius: 1rem;
+    background-color: #0051ff;
+    color: #000000;
+}
+
+.تسوق{
+    background-color: #000000;
+    color: #879cca;
+    position: absolute;
+    top: 60%;
+    right: 20%;
+    padding: 0 20px;
+    border-radius: 1rem;
+}
+
+.تسوق:hover{
+    border-radius: 3rem;
+    background-color: #879cca;
+    color: #000000;
+}
+
+.normalpro{
+    position: absolute;
+    top: 220px;
+    right: 250px;
+}
+
+.normalpro .pro1, .normalpro .pro2{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    background-color: #131425;
+    border-radius: 16px;
+    box-shadow:0px 0px 40px rgba(0, 255, 255, 0.35) ,0px 0px 60px rgba(0, 180, 255, 0.25),0px 0px 80px rgba(0, 120, 255, 0.15) ;
+    margin: 1rem;
+    position: absolute;
+}
+
+.normalpro .pro1 img,
+.normalpro .pro2 img{
+    width: 200px;
+    height: 200px;
+    position: absolute;    
+    border-radius: 16px;
+}
+
+.normalpro .pro2 {
+    left: -450px; 
+}
+.normalpro .pro1 .pi , .normalpro .pro2 .pi{
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    font-size: 1rem;
+    background-color: #00ff00;
+    padding: 0 10px;   
+    border-radius: 1rem; 
+    color: #131425;
+    font-weight: bold;
+}
+
+.normalpro .pro1 h2 , .normalpro .pro2 h2{
+    position: absolute;
+    top: 0%;
+    right: 5%;
+    font-size: 0.8rem;
+    color: #000000;
+    z-index: 999;
+    padding: 0 15px;
+    backdrop-filter: blur(10px);
+    border-radius: 1rem;
+}
+
+.normalpro .pro1 .pibr , .normalpro .pro2 .pibr{
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    font-size: 1rem;
+    text-decoration: line-through;
+    background-color: #ff0000b7;
+    padding: 0 10px;   
+    border-radius: 1rem; 
+}
+
+.bottom{
+    visibility: hidden;
+}
+
+.normalpro .pro1 .BTNShopNow , .normalpro .pro2 .BTNShopNow{
+    position: absolute;
+    top: 85%;
+    left: 0%;
+    background-color: #000000;
+    color: #879cca;
+    padding: 0 10px;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+}
+
+.normalpro .pro1 .BTNShopNow:hover , .normalpro .pro2 .BTNShopNow:hover{
+    scale: 1.1;
+    background-color: #0051ff;
+}
+
+.for{
+    position: absolute;
+    top: 85.5%;
+    right: 74.5%;
+    font-size: 1rem;
+    color: #000000;
+    background-color: #ffffff17;
+    backdrop-filter: blur(20px);
+    font-family: rakkas, cursive;
+    padding: 5px 20px;
+    border-radius: 1rem;
+}
+
+@media (max-width: 450px){
+
+    /* ترتيب الصفحة */
+    body{
+        overflow-x: hidden;
+    }
+
+    /* اللوجو */
+    .logo img{
+        width: 55px;
+        right: 10px;
+        top: 5px;
+    }
+    .logo h1{
+        right: 75px;
+        top: 10px;
+        font-size: 1.2rem;
+    }
+    .logo h2{
+        right: 125px;
+        top: 10px;
+        font-size: 1.2rem;
+    }
+
+    /* النافبار */
+    .navbar ul{
+        position: static;
+        margin-top: 80px;
+        text-align: center;
+    }
+    .navbar li{
+        display: block;
+        margin: 10px 0;
+    }
+
+    /* قسم أفضل المنتجات */
+    .pestproducts{
+        position: static;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .pestproducts img.bo{
+        position: static;
+        width: 90%;
+        margin-top: 10px;
+    }
+
+    .pestproducts img.pos{
+        position: static;
+        width: 65%;
+        margin: 10px auto;
+    }
+
+    .BTNshopaboutcinabone{
+        display: block;
+        margin: 15px auto;
+        width: fit-content;
+    }
+
+    /* قسم الخصم */
+    .thepriducts{
+        position: static;
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .mainproduct{
+        position: static;
+        width: 90%;
+        height: auto;
+        margin: 0 auto;
+        padding-bottom: 20px;
+    }
+
+    .mainproduct img{
+        position: static;
+        width: 70%;
+        margin: 10px auto;
+    }
+
+    .mainproduct h2,
+    .mainproduct h3,
+    .mainproduct .price1,
+    .mainproduct .price2,
+    .mainproduct .تسوق{
+        position: static;
+        margin: 8px 0;
+        display: block;
+    }
+
+    .mainproduct .تسوق{
+        width: fit-content;
+        margin: 10px auto;
+    }
+
+    /* المنتج الثاني */
+    .theproducts{
+        position: static;
+        width: 90%;
+        margin: 30px auto;
+        padding: 10px 0;
+    }
+    .theproducts .img{
+        width: 100%;
+        height: auto;
+    }
+    .theproducts h2,
+    .theproducts h4,
+    .theproducts .h4,
+    .theproducts a{
+        position: static;
+        margin: 8px 0;
+        display: block;
+        text-align: center;
+    }
+
+    /* المنتجات الصغيرة */
+    .normalpro{
+        position: static;
+        text-align: center;
+        margin: 30px 0;
+    }
+
+    .normalpro .pro1,
+    .normalpro .pro2{
+        position: static;
+        display: block;
+        width: 80%;
+        height: auto;
+        margin: 20px auto;
+        padding-bottom: 25px;
+    }
+
+    .normalpro .pro1 img,
+    .normalpro .pro2 img{
+        position: static;
+        width: 100%;
+        height: auto;
+        border-radius: 16px;
+        margin-bottom: 10px;
+    }
+
+    .normalpro h2,
+    .normalpro .pibr,
+    .normalpro .pi,
+    .normalpro .BTNShopNow{
+        position: static;
+        margin: 8px 0;
+        display: block;
+    }
+
+    .normalpro .BTNShopNow{
+        width: fit-content;
+        margin: 10px auto;
+    }
+
+    .for{
+        position: static;
+        margin: 20px auto;
+        width: fit-content;
+        display: block;
+    }
+}
